@@ -1,0 +1,12 @@
+{
+  "name": "fengniao-saig27",
+  "version": "3.1.0",
+  "private": true,
+  "description": "蜂鸟核价：物料清单和报价自动核算（SAIG 第 27 题）。单文件离线网页，无后端。",
+  "scripts": {
+    "test": "node tests/核对验收.cjs && node tests/导入验收.cjs && node tests/保存验收.cjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.40.0"
+  }
+}
